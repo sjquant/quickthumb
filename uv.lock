@@ -2059,7 +2059,7 @@ requires-dist = [
     { name = "pypdfium2", marker = "extra == 'pdf'", specifier = ">=5.15.2,<6.0.0" },
     { name = "python-pptx", marker = "extra == 'pptx'", specifier = ">=1.0.2,<2.0" },
     { name = "qrcode", specifier = ">=8.2,<9.0" },
-    { name = "rembg", marker = "python_full_version >= '3.11' and extra == 'rembg'", specifier = ">=2.0.87,<3.0.0" },
+    { name = "rembg", marker = "python_full_version >= '3.11' and extra == 'rembg'", specifier = ">=2.0.88,<3.0.0" },
     { name = "reportlab", marker = "extra == 'pdf'", specifier = ">=5.1.0,<6.0.0" },
     { name = "typer", marker = "extra == 'cli'", specifier = ">=0.24.1,<1.0" },
     { name = "typing-extensions", specifier = ">=4.15.0,<5.0.0" },
@@ -2104,7 +2104,7 @@ wheels = [
 
 [[package]]
 name = "rembg"
-version = "2.0.87"
+version = "2.0.88"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jsonschema" },
@@ -2118,9 +2118,9 @@ dependencies = [
     { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/06/80/fec75ee0e2ed9e1d94f1afbf9f27a1361e7976126a87a7f35e0349ce1dc3/rembg-2.0.87.tar.gz", hash = "sha256:34674fdde1e15e17a38dfb8560f1e6f232a27de48f3204b154049f8b7dfd65d8", size = 55787, upload-time = "2026-11-06T01:19:56.005Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2d/f6/c9892712e43849cf3343da89d1e784fbb9e40d9a5a858a6fc72639bc95de/rembg-2.0.88.tar.gz", hash = "sha256:121d3c4b14aab2c9c9411e345c93d42202a0aca5205b514c50ab8ea088d5aef2", size = 56405, upload-time = "2026-11-24T13:55:17.33Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5b/10/5380109d4e825ba934409ed6206a8986d8ba99f80283aa893de443cbb842/rembg-2.0.87-py3-none-any.whl", hash = "sha256:928468af97067e09232505bd9c7714a5c34e0a8624382e04236faaba4734ecd6", size = 70625, upload-time = "2026-11-06T01:19:57.161Z" },
+    { url = "https://files.pythonhosted.org/packages/af/d0/731d0489ce71ab7e4e7971ae41a94ed942c2b459455dd610e162624ad125/rembg-2.0.88-py3-none-any.whl", hash = "sha256:f07b5299a8b6a6dbfa65832ee96b44180800a635eb19aa006de8587051ac0385", size = 71509, upload-time = "2026-11-24T13:55:18.292Z" },
 ]
 
 [[package]]
