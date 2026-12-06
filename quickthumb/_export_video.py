@@ -2952,9 +2952,11 @@ def _blend_rgba(
     alpha = ImageMath.lambda_eval(lambda a: a["old"] + a["new"], old=old_alpha, new=new_alpha)
     channels = [
         ImageMath.lambda_eval(
-            lambda a: (a["old"] * a["old_alpha"] + a["new"] * a["new_alpha"])
-            / (a["alpha"] + (a["alpha"] == 0))
-            + 0.5,
+            lambda a: (
+                (a["old"] * a["old_alpha"] + a["new"] * a["new_alpha"])
+                / (a["alpha"] + (a["alpha"] == 0))
+                + 0.5
+            ),
             old=previous.getchannel(channel).convert("F"),
             new=incoming.getchannel(channel).convert("F"),
             old_alpha=old_alpha,

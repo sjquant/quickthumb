@@ -355,9 +355,9 @@ class ParentDiagnosticSources:
                 core = ImageChops.multiply(
                     core,
                     edge.point(
-                        lambda value, allow_empty=allow_empty: 255
-                        if value >= 243 or allow_empty and value <= 12
-                        else 0
+                        lambda value, allow_empty=allow_empty: (
+                            255 if value >= 243 or allow_empty and value <= 12 else 0
+                        )
                     ),
                 )
         local = Image.new("RGBA", size, "white")
