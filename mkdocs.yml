@@ -391,6 +391,9 @@ extra_css:
   - stylesheets/extra.css
 
 extra:
+  analytics:
+    provider: google
+    property: G-BEFGY2PNT6
   ui:
     main_navigation: Main navigation
     home: quickthumb home
